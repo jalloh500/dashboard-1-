@@ -6,4 +6,4 @@ the cost of rooms for all patients per annum.
 the running cost per annum and where the most money is being spent. 
 ...
 
-![healthcare project](healthcareproject.png)
+![healthcare project](healthcare.png)
